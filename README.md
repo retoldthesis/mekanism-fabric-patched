@@ -2,6 +2,8 @@
 
 Somebody ported Mekanism to Fabric, which is honestly impressive. I run a big modpack on it, kept running into small things, and fixed them. Instead of keeping a jar named `final_FINAL_really2.jar` on my desktop, here it is with a changelog like a real adult project.
 
+These are my own private reworks and fixes for my modpack, shared as-is in case they help someone else. No support, no promises, and I'm also sending the bugs I found upstream to the port's author so hopefully this repo becomes unnecessary.
+
 **It is not my port.** All the hard work is [ErfinderLabyrinth's MekanismForFabric](https://github.com/ErfinderLabyrinth/MekanismForFabric-unofficial), which is built on [Aidan Brady's Mekanism](https://github.com/mekanism/Mekanism). Everything is MIT, credits in [NOTICE.md](NOTICE.md). Not affiliated with either of them. If something here breaks, don't bother them, bother me.
 
 ## What you get
