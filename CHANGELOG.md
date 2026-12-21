@@ -7,6 +7,7 @@ Based on the community Fabric port MekanismForFabric **v1.20.1-0.1.1.12**.
 - Fixed buckets not fitting into the Electrolytic Separator, Rotary Condensentrator, Chemical Washer, PRC, Nutritional Liquifier and Fluidic Plenisher: their tank sizes were still in the wrong unit (x81).
 - Shift+scroll mode switching works again (Configurator, tanks, jetpack...). The original mixin was removed in patched.1 because it crashed; it's rewritten without the local capture. See `patches/scroll-fix`.
 - Water in GUI gauges and pipes is blue again instead of white/grey; Fabric's vanilla water handler returns white when asked without a world position. See `patches/water-tint`.
+- Upgrade window (and crafting window) slots: the item showed up in the top-left corner of the GUI instead of in the window slot, because vanilla's private `renderSlot` can't be overridden like on Forge. A small mixin now hands virtual slots to the window element. See `patches/virtual-slot-render`.
 
 ## 0.1.1.12-patched.3 - 2026-12-21
 - Fixed the crash `An outer transaction is already active on this thread` (for example shift-clicking a fluid item into a machine). All 241 places that opened an outer transaction now open a nested one when another transaction is already running. See `patches/txfix`.
