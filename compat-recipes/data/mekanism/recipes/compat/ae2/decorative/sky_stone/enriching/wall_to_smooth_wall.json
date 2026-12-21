@@ -1,0 +1,19 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "ingredient": {
+      "item": "ae2:sky_stone_wall"
+    }
+  },
+  "output": {
+    "item": "ae2:smooth_sky_stone_wall"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "ae2"
+      ]
+    }
+  ]
+}

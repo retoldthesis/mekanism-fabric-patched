@@ -1,0 +1,18 @@
+# Changelog
+
+Based on the community Fabric port MekanismForFabric **v1.20.1-0.1.1.12**.
+
+## 0.1.1.12-patched.3 - 2026-12-21
+- Fixed the crash `An outer transaction is already active on this thread` (for example shift-clicking a fluid item into a machine). All 241 places that opened an outer transaction now open a nested one when another transaction is already running. See `patches/txfix`.
+- New: `mekanism-compat-recipes` 0.1.0, 65 AE2 / Farmer's Delight recipes the port was missing.
+
+## 0.1.1.12-patched.2 - 2026-12-20
+- Fixed cardboard boxes not unpacking (the break-permission check in `BlockCardboardBox.canReplace` was inverted). One byte. See `patches/cardboard-box-fix`.
+
+## 0.1.1.12-patched.1 - 2026-12-19
+- Runs on Fabric Loader 0.16.14 (dependency lowered from `>=0.18.3`).
+- Bundles MixinExtras 0.5.0.
+- Removed the bundled fabric-permissions-api 0.3.3: it broke Simple Voice Chat on 1.20.1 (missing method).
+- Removed `LevelRendererMixin` (conflicted with Sodium) and `MouseHandlerMixin` (crash on scroll from an uninitialised LocalRef).
+- Made mixin injectors non-fatal (`defaultRequire` 1 -> 0).
+- `BlockModelDeserializerMixin` now returns null instead of throwing on models with a foreign `loader` key, which fixes purple Tinkers' Construct / Sophisticated Backpacks models.

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "mekanism_compat_recipes",
+  "version": "0.1.0",
+  "name": "Mekanism Compat Recipes (AE2, Farmer's Delight)",
+  "description": "Restores Mekanism's AE2 and Farmer's Delight crushing/enriching/sawing recipes dropped by the Fabric port. Data only.",
+  "license": "MIT",
+  "environment": "*",
+  "depends": {"fabric-resource-conditions-api-v1": "*", "mekanism": "*"}
+}

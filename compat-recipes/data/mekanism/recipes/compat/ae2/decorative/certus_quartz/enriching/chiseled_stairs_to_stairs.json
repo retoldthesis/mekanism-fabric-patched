@@ -1,0 +1,19 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "ingredient": {
+      "item": "ae2:chiseled_quartz_stairs"
+    }
+  },
+  "output": {
+    "item": "ae2:quartz_stairs"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "ae2"
+      ]
+    }
+  ]
+}
