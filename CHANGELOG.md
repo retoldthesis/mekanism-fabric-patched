@@ -2,6 +2,9 @@
 
 Based on the community Fabric port MekanismForFabric **v1.20.1-0.1.1.12**.
 
+## 0.1.1.12-patched.5 - 2026-12-21
+- Fixed a dedicated server crash (`NoClassDefFoundError: net/minecraft/class_1132`) when crafting with Mekanism items, for example in an AE2 crafting terminal. A client-only class was named in the recipe upgrade code. See `patches/server-class-fix`.
+
 ## 0.1.1.12-patched.4 - 2026-12-21
 - Fixed a server crash (`This registry can't create intrusive holders`) when a fluid got into an Electrolytic Separator. Same call was in the Oredictionificator and the JEI helper. See `patches/fluid-fixes`.
 - Fixed buckets not fitting into the Electrolytic Separator, Rotary Condensentrator, Chemical Washer, PRC, Nutritional Liquifier and Fluidic Plenisher: their tank sizes were still in the wrong unit (x81).
