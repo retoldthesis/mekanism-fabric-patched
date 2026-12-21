@@ -5,6 +5,7 @@ Based on the community Fabric port MekanismForFabric **v1.20.1-0.1.1.12**.
 ## 0.1.1.12-patched.4 - 2026-12-21
 - Fixed a server crash (`This registry can't create intrusive holders`) when a fluid got into an Electrolytic Separator. Same call was in the Oredictionificator and the JEI helper. See `patches/fluid-fixes`.
 - Fixed buckets not fitting into the Electrolytic Separator, Rotary Condensentrator, Chemical Washer, PRC, Nutritional Liquifier and Fluidic Plenisher: their tank sizes were still in the wrong unit (x81).
+- Shift+scroll mode switching works again (Configurator, tanks, jetpack...). The original mixin was removed in patched.1 because it crashed; it's rewritten without the local capture. See `patches/scroll-fix`.
 
 ## 0.1.1.12-patched.3 - 2026-12-21
 - Fixed the crash `An outer transaction is already active on this thread` (for example shift-clicking a fluid item into a machine). All 241 places that opened an outer transaction now open a nested one when another transaction is already running. See `patches/txfix`.
