@@ -2,6 +2,9 @@
 
 Based on the community Fabric port MekanismForFabric **v1.20.1-0.1.1.12**.
 
+## 0.1.1.12-patched.6 - 2026-12-23
+- Fixed the `Stack size changed by a different amount (N) than requested (0)` ERROR flood (a stack trace per tick, 25,000+ lines in minutes) from an Electrolytic Separator draining gas into a gas tank item. Fabric `Storage.insert` returns the amount inserted, the ported log check expected Forge's remainder (0). Transfers were fine, only the check was wrong. See `patches/insert-log-fix`.
+
 ## 0.1.1.12-patched.5 - 2026-12-21
 - Fixed a dedicated server crash (`NoClassDefFoundError: net/minecraft/class_1132`) when crafting with Mekanism items, for example in an AE2 crafting terminal. A client-only class was named in the recipe upgrade code. See `patches/server-class-fix`.
 
