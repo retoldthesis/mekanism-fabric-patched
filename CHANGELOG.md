@@ -2,6 +2,9 @@
 
 Based on the community Fabric port MekanismForFabric **v1.20.1-0.1.1.12**.
 
+## 0.1.1.12-patched.7 - 2026-12-25
+- Fixed blank/missing inventory icons for all factories (and every other `mekanism:composite` model) when ModernFix `dynamic_resources` is on: the composite's child models never had their parents resolved and baked to zero quads. See `patches/composite-parents`.
+
 ## 0.1.1.12-patched.6 - 2026-12-23
 - Fixed the `Stack size changed by a different amount (N) than requested (0)` ERROR flood (a stack trace per tick, 25,000+ lines in minutes) from an Electrolytic Separator draining gas into a gas tank item. Fabric `Storage.insert` returns the amount inserted, the ported log check expected Forge's remainder (0). Transfers were fine, only the check was wrong. See `patches/insert-log-fix`.
 
